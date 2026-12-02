@@ -13,13 +13,13 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  imageUrl: "/profile.svg",
+  name: "김영서",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  imageUrl: "/me.jpeg",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com" },
+  { id: "github", title: "🔗 GitHub", url: "https://github.com/YoungSeo29" },
   { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
   { id: "blog", title: "Blog", url: "https://example.com" },
 ];

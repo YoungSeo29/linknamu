@@ -3,21 +3,44 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #3b2f28;
+  --muted: #8a7466;
+  /* 크림 → 연한 살구 */
+  --bg-from: #fffaf3;
+  --bg-via: #ffefe2;
+  --bg-to: #ffdcc8;
+  --glow: rgba(255, 255, 255, 0.7);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #f5ebe3;
+    --muted: #b9a596;
+    --bg-from: #1b1512;
+    --bg-via: #241a15;
+    --bg-to: #33221a;
+    --glow: rgba(255, 180, 140, 0.08);
   }
 }
 
+html {
+  background: var(--bg-from);
+}
+
 body {
+  min-height: 100vh;
+  min-height: 100dvh;
   color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, var(--glow), transparent 70%),
+    linear-gradient(170deg, var(--bg-from) 0%, var(--bg-via) 50%, var(--bg-to) 100%);
+  background-attachment: fixed;
+  font-family:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
+    sans-serif;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
 }
 
 @layer utilities {
